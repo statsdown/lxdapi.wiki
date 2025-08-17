@@ -1,3 +1,9 @@
+一键命令：
+~~~
+
+
+
+
 ~~~
 root@ubuntu:~# wget https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/lxdinstall.sh
 --2025-08-17 18:53:07--  https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/lxdinstall.sh
