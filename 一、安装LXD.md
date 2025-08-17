@@ -3,7 +3,7 @@
 wget https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/lxdinstall.sh
 bash lxdinstall.sh
 ~~~
-**这边注意了，储存必须zfs，然后硬盘大小自行设置，或者使用lxd init --auto自动配置。**
+**注**：初始化储存必须zfs，然后硬盘大小自行设置，或者使用lxd init --auto自动配置。
 
 
 ### 2.日志参考：
