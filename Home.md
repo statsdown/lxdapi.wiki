@@ -1,4 +1,7 @@
 [一、安装LXD](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%B8%80%E3%80%81%E5%AE%89%E8%A3%85LXD)
+
 [二、安装GO后端](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%8C%E3%80%81%E5%AE%89%E8%A3%85GO%E5%90%8E%E7%AB%AF)
+
 [三、配置魔方插件](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%B8%89%E3%80%81%E9%85%8D%E7%BD%AE%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6)
+
 [四、镜像安装](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%9B%9B%E3%80%81%E9%95%9C%E5%83%8F%E5%AE%89%E8%A3%85)
