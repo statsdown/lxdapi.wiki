@@ -7,3 +7,5 @@
 [三、配置魔方插件](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%B8%89%E3%80%81%E9%85%8D%E7%BD%AE%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6)
 
 [四、镜像安装](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%9B%9B%E3%80%81%E9%95%9C%E5%83%8F%E5%AE%89%E8%A3%85)
+
+由于文本描述始终有限,插件和服务端本身免费使用,暂时本人不提供免费部署服务。有尝部署30-100,有意或者咨询联系微信号：fsynetcom
