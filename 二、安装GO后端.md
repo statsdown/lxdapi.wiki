@@ -1,7 +1,6 @@
 ### 1.一键命令
 ~~~
-wget https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/goinstall.sh
-bash goinstall.sh
+bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/goinstall.sh)
 ~~~
 **注**：安装过程中只需要提供公网IP和一串随机哈希即可。
 
