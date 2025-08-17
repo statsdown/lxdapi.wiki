@@ -1,5 +1,7 @@
 请详细参考本教程以免出现错误。
 
+**注**：所有测试开发环境均在Ubuntu25.04+魔方财务系统3.7.5下通过
+
 [一、安装LXD](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%B8%80%E3%80%81%E5%AE%89%E8%A3%85LXD)
 
 [二、安装GO后端](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%8C%E3%80%81%E5%AE%89%E8%A3%85GO%E5%90%8E%E7%AB%AF)
