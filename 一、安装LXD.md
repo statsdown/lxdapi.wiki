@@ -1,9 +1,12 @@
 一键命令：
 ~~~
+wget https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/lxdinstall.sh
+bash lxdinstall.sh
+~~~
+这边注意了，储存必须zfs，然后硬盘大小自行设置。
 
 
-
-
+日志参考：
 ~~~
 root@ubuntu:~# wget https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/lxdinstall.sh
 --2025-08-17 18:53:07--  https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/lxdinstall.sh
