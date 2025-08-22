@@ -6,39 +6,45 @@ bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/h
 
 ### 2.日志参考
 ~~~
-root@ubuntu:~# wget https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/goinstall.sh
---2025-08-18 01:38:00--  https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/goinstall.sh
-Resolving raw.githubusercontent.com (raw.githubusercontent.com)... 185.199.108.133, 185.199.110.133, 185.199.109.133, ...
-Connecting to raw.githubusercontent.com (raw.githubusercontent.com)|185.199.108.133|:443... connected.
-HTTP request sent, awaiting response... 200 OK
-Length: 4205 (4.1K) [text/plain]
-Saving to: ‘goinstall.sh’
-
-goinstall.sh                  100%[================================================>]   4.11K  --.-KB/s    in 0s      
-
-2025-08-18 01:38:00 (65.3 MB/s) - ‘goinstall.sh’ saved [4205/4205]
-
-root@ubuntu:~# bash goinstall.sh
-[INFO] 安装依赖...
+# 执行脚本
+root@ubuntu:~# bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/goinstall.sh) -v v1.0.0-beta.1
 Hit:1 http://ports.ubuntu.com/ubuntu-ports plucky InRelease
 Hit:2 http://ports.ubuntu.com/ubuntu-ports plucky-updates InRelease
 Hit:3 http://ports.ubuntu.com/ubuntu-ports plucky-backports InRelease
 Hit:4 http://ports.ubuntu.com/ubuntu-ports plucky-security InRelease
-4 packages can be upgraded. Run 'apt list --upgradable' to see them.
-[OK] 依赖安装完成
-[INFO] 下载程序...
-[OK] 程序安装完成
-外网IP [173.208.194.82]: 137.131.244.135
-API Hash [384fde3636e6e01e0194d2976d8f26410af3e846e573379cb1a09e2f0752d8cc]: 384fde3636e6e01e0194d2976d8f26410af3e846e573379cb1a09e2f0752d8cc
-[OK] 使用外网IP: 137.131.244.135
-[OK] 使用API Hash: 384fde3636e6e01e0194d2976d8f26410af3e846e573379cb1a09e2f0752d8cc
-[OK] 配置文件更新完成
-Created symlink '/etc/systemd/system/multi-user.target.wants/zjmf-lxd-server.service' → '/etc/systemd/system/zjmf-lxd-server.service'.
-[OK] 服务已启动
+2 packages can be upgraded. Run 'apt list --upgradable' to see them.
+curl is already the newest version (8.12.1-3ubuntu1).
+wget is already the newest version (1.24.5-2ubuntu1).
+unzip is already the newest version (6.0-28ubuntu6).
+openssl is already the newest version (3.4.1-1ubuntu3).
+xxd is already the newest version (2:9.1.0967-1ubuntu4).
+systemd is already the newest version (257.4-1ubuntu3.1).
+Summary:                    
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 2
 
-[OK] 安装/升级完成！
-[INFO] 进程: lxdapi-arm64
-[INFO] 目录: /opt/zjmf-lxd-server
-[INFO] 配置: /opt/zjmf-lxd-server/config.yaml
-[INFO] 访问: https://137.131.244.135:8080
+# 自定义配置/回车默认
+外网IP [137.131.244.135]: 
+API Hash [B69FE4589D2FC089]: 
+Created symlink '/etc/systemd/system/multi-user.target.wants/lxdapi.service' → '/etc/systemd/system/lxdapi.service'.
+
+[OK] 安装/升级完成
+数据目录: /opt/lxdapi
+外网IP: 137.131.244.135
+API Hash: B69FE4589D2FC089
+
+# 判断是否启动
+服务状态信息:
+● lxdapi.service - lxdapi-xkatld
+     Loaded: loaded (/etc/systemd/system/lxdapi.service; enabled; preset: enabled)
+     Active: active (running) since Sat 2025-08-23 06:30:54 CST; 27ms ago
+ Invocation: ec58edda4a8a4a3ea36a7911756a55ef
+   Main PID: 36659 (lxdapi-arm64)
+      Tasks: 5 (limit: 21445)
+     Memory: 1.2M (peak: 1.5M)
+        CPU: 14ms
+     CGroup: /system.slice/lxdapi.service
+             └─36659 /opt/lxdapi/lxdapi-arm64
+
+Aug 23 06:30:54 ubuntu systemd[1]: Started lxdapi.service - lxdapi-xkatld.
+
 ~~~
