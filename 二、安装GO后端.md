@@ -56,3 +56,22 @@ API Hash: B69FE4589D2FC089
 Aug 23 06:30:54 ubuntu systemd[1]: Started lxdapi.service - lxdapi-xkatld.
 
 ~~~
+
+### 3.再次判断是否启动成功
+浏览器输入IP+8080端口
+~~~
+{
+  "description": "魔方财务系统专用LXD容器管理后端",
+  "docs": "/swagger/index.html",
+  "github": "https://github.com/xkatld/zjmf-lxd-server",
+  "lxd_version": "5.21.3",
+  "system": {
+    "arch": "arm64",
+    "distribution": "Ubuntu 25.04",
+    "kernel": "6.14.0-1011-oracle",
+    "os": "linux",
+    "summary": "Ubuntu 25.04 (arm64) 6.14.0-1011-oracle"
+  },
+  "version": "1.0.0"
+}
+~~~
