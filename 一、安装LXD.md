@@ -2,7 +2,9 @@
 ~~~
 bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/lxdinstall.sh)
 ~~~
-**注**：初始化储存必须zfs，然后硬盘大小自行设置。
+**注**：
+初始化储存Ubuntu选择zfs/Debian选择btrfs
+然后硬盘大小自行设置。
 
 
 ### 2.日志参考
