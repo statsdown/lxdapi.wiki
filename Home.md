@@ -12,4 +12,6 @@
 
 [四、镜像安装](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%9B%9B%E3%80%81%E9%95%9C%E5%83%8F%E5%AE%89%E8%A3%85)
 
+[五、常见问题](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%94%E3%80%81%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+
 由于文本描述始终有限,插件和服务端本身免费使用,暂时本人不提供免费部署服务。有尝部署30-100,有意或者咨询联系微信号：fsynetcom
