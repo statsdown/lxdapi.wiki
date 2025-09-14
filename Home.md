@@ -8,11 +8,19 @@
 
 视频教程：https://www.bilibili.com/video/BV1y2pczJEuk/
 
-[二、安装GO后端](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%8C%E3%80%81%E5%AE%89%E8%A3%85GO%E5%90%8E%E7%AB%AF)
+[二、镜像安装](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%8C%E3%80%81%E9%95%9C%E5%83%8F%E5%AE%89%E8%A3%85)
 
-[三、配置魔方插件](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%B8%89%E3%80%81%E9%85%8D%E7%BD%AE%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6)
+视频教程：https://www.bilibili.com/video/BV1F5pczGE5M/
 
-[四、镜像安装](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%9B%9B%E3%80%81%E9%95%9C%E5%83%8F%E5%AE%89%E8%A3%85)
+[三、安装GO后端](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%B8%89%E3%80%81%E5%AE%89%E8%A3%85GO%E5%90%8E%E7%AB%AF)
+
+视频教程：https://www.bilibili.com/video/BV1cGpczCEwJ/
+
+[四、配置魔方插件](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%9B%9B%E3%80%81%E9%85%8D%E7%BD%AE%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6)
+
+视频教程：https://www.bilibili.com/video/BV1J7pczgEPX/
+
+视频教程：https://www.bilibili.com/video/BV1E7pczgEVF/
 
 [五、常见问题](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%94%E3%80%81%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
