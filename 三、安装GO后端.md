@@ -1,14 +1,14 @@
 ### 1.一键命令
 ~~~
-bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/goinstall.sh) -v v1.0.0-beta.7
+bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/goinstall.sh) -v v1.0.0-beta.8
 ~~~
 **注**：
 
 安装过程中只需要提供公网IP和一串随机哈希即可,
 
-自行更改版本号`-v v1.0.0-beta.7`,
+自行更改版本号`-v v1.0.0-beta.8`,
 
-使用`-v v1.0.0-beta.7 -f`可强制覆盖并更新，
+使用`-v v1.0.0-beta.8 -f`可强制覆盖并更新，
 
 使用`-d`可强制删除服务记得自行备份。
 
