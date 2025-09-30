@@ -1,9 +1,9 @@
 ### 1.一键命令
 ~~~
-bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/shell/lxdinstall.sh)
+bash <(curl -sSL https://github.com/xkatld/zjmf-lxd-server/raw/refs/heads/main/install/lxd.sh)
 ~~~
 **注**：
-初始化储存Ubuntu选择zfs/Debian选择btrfs
+初始化储存推荐选择btrfs
 然后硬盘大小自行设置。
 
 
