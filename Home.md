@@ -22,6 +22,8 @@
 
 视频教程：https://www.bilibili.com/video/BV1E7pczgEVF/
 
+[五、安装节点监控面板](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%94%E3%80%81%E5%AE%89%E8%A3%85%E8%8A%82%E7%82%B9%E7%9B%91%E6%8E%A7%E9%9D%A2%E6%9D%BF)
+
 [六、常见问题](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%85%AD%E3%80%81%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 由于文本描述始终有限,插件和服务端本身免费使用,暂时本人不提供免费部署服务。有尝部署30-100,有意或者咨询联系微信号：fsynetcom
