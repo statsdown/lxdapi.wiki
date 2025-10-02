@@ -8,7 +8,7 @@
 
 视频教程：https://www.bilibili.com/video/BV1y2pczJEuk/
 
-[二、镜像安装](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%8C%E3%80%81%E9%95%9C%E5%83%8F%E5%AE%89%E8%A3%85)
+[二、安装或构建镜像](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%8C%E3%80%81%E5%AE%89%E8%A3%85%E6%88%96%E6%9E%84%E5%BB%BA%E9%95%9C%E5%83%8F)
 
 视频教程：https://www.bilibili.com/video/BV1F5pczGE5M/
 
