@@ -6,9 +6,9 @@ bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/h
 
 安装过程中只需要提供公网IP和一串随机哈希即可,
 
-自行更改版本号`-v v1.0.0-beta.10`,
+自行更改版本号`-v v1.0.1`,
 
-使用`-v v1.0.0-beta.10 -f`可强制覆盖并更新，
+使用`-v v1.0.1 -f`可强制覆盖并更新，
 
 使用`-d`可强制删除服务记得自行备份。
 
