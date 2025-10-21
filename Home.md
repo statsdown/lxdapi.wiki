@@ -10,7 +10,7 @@
 
 安装脚本
 ~~~
-bash <(curl -sSL https://github.com/xkatld/zjmf-lxd-server/raw/refs/heads/main/install/lxd.sh)
+bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxd.sh)
 ~~~
 
 视频教程：https://www.bilibili.com/video/BV1y2pczJEuk/
