@@ -1,8 +1,8 @@
 请详细参考本教程以免出现错误。
 
 **注**：
-- 所有测试开发环境均在Ubuntu25.04+LXD6.5+魔方财务系统3.7.5下通过
-- 本程序基于Ubuntu/Debian最新系统开发，部署请优先使用最新的镜像
+- 所有测试开发环境均在Debian12/13-Ubuntu24/25下LXD5.21/6.5下通过测试
+- 本程序基于Ubuntu/Debian最新系统开发，部署请优先使用最新的纯净镜像
 
 [【完整部署流程视频-v1.0.2】 ](https://www.bilibili.com/video/BV1NYs8zzEyx/?share_source=copy_web&vd_source=9192f4d25f42c5ef27ebc3fea5de9588)
 
