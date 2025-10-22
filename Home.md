@@ -4,7 +4,7 @@
 - 所有测试开发环境均在Ubuntu25.04+LXD6.5+魔方财务系统3.7.5下通过
 - 本程序基于Ubuntu/Debian最新系统开发，部署请优先使用最新的镜像
 
-【完整部署流程视频-v1.0.2】 https://www.bilibili.com/video/BV1NYs8zzEyx/?share_source=copy_web&vd_source=9192f4d25f42c5ef27ebc3fea5de9588
+[【完整部署流程视频-v1.0.2】 ](https://www.bilibili.com/video/BV1NYs8zzEyx/?share_source=copy_web&vd_source=9192f4d25f42c5ef27ebc3fea5de9588)
 
 [一、安装LXD](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%B8%80%E3%80%81%E5%AE%89%E8%A3%85LXD)
 
