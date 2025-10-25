@@ -24,14 +24,14 @@ bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/h
 
 安装脚本
 ~~~
-bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.2
+bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.3
 ~~~
 
 [四、安装节点监控面板](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%94%E3%80%81%E5%AE%89%E8%A3%85%E8%8A%82%E7%82%B9%E7%9B%91%E6%8E%A7%E9%9D%A2%E6%9D%BF)
 
 安装脚本
 ~~~
-bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxdweb.sh) -v v1.0.2
+bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxdweb.sh) -v v1.0.3
 ~~~
 
 [五、配置魔方插件](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%9B%9B%E3%80%81%E9%85%8D%E7%BD%AE%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6)
