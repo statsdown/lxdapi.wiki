@@ -24,18 +24,11 @@ bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/h
 
 安装脚本
 ~~~
-bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.3
+bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxdapi.sh) -v v1.0.5
 ~~~
 
-[四、安装节点监控面板](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%BA%94%E3%80%81%E5%AE%89%E8%A3%85%E8%8A%82%E7%82%B9%E7%9B%91%E6%8E%A7%E9%9D%A2%E6%9D%BF)
+[四、配置魔方插件](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%9B%9B%E3%80%81%E9%85%8D%E7%BD%AE%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6)
 
-安装脚本
-~~~
-bash <(curl -sSL https://raw.githubusercontent.com/xkatld/zjmf-lxd-server/refs/heads/main/install/lxdweb.sh) -v v1.0.3
-~~~
-
-[五、配置魔方插件](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%9B%9B%E3%80%81%E9%85%8D%E7%BD%AE%E9%AD%94%E6%96%B9%E6%8F%92%E4%BB%B6)
-
-[六、常见问题](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%85%AD%E3%80%81%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+[五、常见问题](https://github.com/xkatld/zjmf-lxd-server/wiki/%E5%85%AD%E3%80%81%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
 
 由于文本描述始终有限,插件和服务端本身免费使用,暂时本人不提供免费部署服务。有尝部署30-100,有意或者咨询联系微信号：fsynetcom
