@@ -1,10 +1,9 @@
 请详细参考本教程以免出现错误。
 
-**注**：
-- 所有测试开发环境均在Debian12/13-Ubuntu24/25下LXD5.21/6.5下通过测试
-- 本程序基于Ubuntu/Debian最新系统开发，部署请优先使用最新的纯净镜像
-
-[【完整部署流程视频-v1.0.2】 ](https://www.bilibili.com/video/BV1NYs8zzEyx/?share_source=copy_web&vd_source=9192f4d25f42c5ef27ebc3fea5de9588)
+- 所有测试开发环境均在Debian13/LXD6.5下通过测试
+- 本程序基于Debian最新系统开发，部署请优先使用最新的纯净镜像
+- 如没有最新系统可以使用DD脚本[reinstall](https://github.com/bin456789/reinstall)重装纯净镜像
+- [【完整部署流程视频-v1.0.2】 ](https://www.bilibili.com/video/BV1NYs8zzEyx/?share_source=copy_web&vd_source=9192f4d25f42c5ef27ebc3fea5de9588)
 
 [一、安装LXD](https://github.com/xkatld/zjmf-lxd-server/wiki/%E4%B8%80%E3%80%81%E5%AE%89%E8%A3%85LXD)
 
